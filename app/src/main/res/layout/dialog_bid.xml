@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/white">
+
+    <!-- Handle indicator -->
+    <View
+        android:layout_width="48dp"
+        android:layout_height="4dp"
+        android:background="@color/divider"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Place Your Bid"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"/>
+
+    <!-- Crop info -->
+    <TextView
+        android:id="@+id/tvDialogCropName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Crop: Wheat"
+        android:textSize="15sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Base price info -->
+    <TextView
+        android:id="@+id/tvDialogBasePrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Base Price: ₹2,000 / Quintal"
+        android:textSize="14sp"
+        android:textColor="@color/green_primary"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Bid Amount Label -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Bid Amount (₹ per Quintal)"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Bid Input -->
+    <EditText
+        android:id="@+id/etBidAmount"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Enter bid amount"
+        android:inputType="numberDecimal"
+        android:textSize="22sp"
+        android:gravity="center"
+        android:background="@drawable/bg_otp_field"
+        android:padding="8dp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Min bid hint -->
+    <TextView
+        android:id="@+id/tvMinBidHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="* Bid must be higher than base price"
+        android:textSize="12sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Buttons Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnCancelBid"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:text="Cancel"
+            android:textSize="16sp"
+            android:textColor="@color/text_secondary"
+            android:backgroundTint="@color/divider"
+            android:layout_marginEnd="8dp"
+            app:cornerRadius="10dp"/>
+
+        <Button
+            android:id="@+id/btnSubmitBid"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:text="Submit Bid"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/green_primary"
+            app:cornerRadius="10dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

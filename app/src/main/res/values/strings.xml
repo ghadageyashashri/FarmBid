@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">FarmBid</string>
+    <string name="tagline">Connecting Farmers &amp; Merchants</string>
+    <string name="enter_phone">Enter Phone Number</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="verify_otp">Verify OTP</string>
+    <string name="i_am_farmer">👨‍🌾 I am a Farmer</string>
+    <string name="i_am_merchant">🧑‍💼 I am a Merchant</string>
+    <string name="add_crop">+ Add New Crop</string>
+    <string name="my_listings">My Crop Listings</string>
+    <string name="place_bid">Place Bid</string>
+    <string name="submit_bid">Submit Bid</string>
+    <string name="view_all_crops">View All Crops</string>
+</resources>

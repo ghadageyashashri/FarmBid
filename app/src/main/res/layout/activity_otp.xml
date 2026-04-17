@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="28dp"
+    android:gravity="center_vertical">
+
+    <!-- Back arrow (optional) -->
+    <TextView
+        android:id="@+id/tvBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="← Back"
+        android:textSize="16sp"
+        android:textColor="@color/green_primary"
+        android:layout_marginBottom="32dp"
+        android:padding="4dp"/>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Verify OTP"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"/>
+
+    <!-- Subtitle showing phone number -->
+    <TextView
+        android:id="@+id/tvPhoneInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="OTP sent to +91 XXXXXXXXXX"
+        android:textSize="15sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="36dp"/>
+
+    <!-- OTP Label -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter 6-digit OTP"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- OTP Input Field -->
+    <EditText
+        android:id="@+id/etOtp"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:hint="- - - - - -"
+        android:inputType="numberPassword"
+        android:maxLength="6"
+        android:textSize="28sp"
+        android:gravity="center"
+        android:letterSpacing="0.5"
+        android:textColor="@color/text_primary"
+        android:background="@drawable/bg_otp_field"
+        android:padding="8dp"/>
+
+    <!-- Verify Button -->
+    <Button
+        android:id="@+id/btnVerifyOtp"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Verify OTP"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/green_primary"
+        android:layout_marginTop="24dp"
+        app:cornerRadius="12dp"/>
+
+    <!-- Resend OTP -->
+    <TextView
+        android:id="@+id/tvResendOtp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Didn't receive OTP? Resend"
+        android:textSize="14sp"
+        android:textColor="@color/green_light"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dp"
+        android:padding="8dp"/>
+
+</LinearLayout>
